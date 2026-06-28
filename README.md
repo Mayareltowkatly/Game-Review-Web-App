@@ -33,7 +33,7 @@ game-review/
 ```
 
 ## Live Demo
-
+https://mayareltowkatly.github.io/Game-Review-Web-App/
 
 ## GitHub Repository
 https://github.com/Mayareltowkatly/Game-Review-Web-App

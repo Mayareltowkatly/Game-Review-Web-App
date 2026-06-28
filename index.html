@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="css/all.min.css" />
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="bg-image"></div>
+        <nav class="navbar navbar-expand-lg custom-navbar">
+            <div class="container">
+
+                <!-- Logo -->
+                <a class="navbar-brand logo" href="#">
+                    GAMEVERSE
+                </a>
+                <!-- Nav Links -->
+                <div class="collapse navbar-collapse justify-content-center"
+                    id="navbarSupportedContent">
+
+                    <ul class="navbar-nav custom-nav">
+
+                        <li class="nav-item active-nav circle-item item1">
+                            <a class="nav-link text-uppercase" href="#" data-bg="images/5.jpg">Shooter</a>
+                        </li>
+
+                        <li class="nav-item circle-item item2">
+                            <a class="nav-link  text-uppercase" href="#" data-bg="images/2.jpg">mmorpg</a>
+                        </li>
+                        <li class="nav-item circle-item item3">
+                            <a class="nav-link  text-uppercase" href="#" data-bg="images/1.jpg">sailing</a>
+                        </li>
+
+                        <li class="nav-item circle-item item4">
+                            <a class="nav-link  text-uppercase" href="#" data-bg="images/4.jpg">permadeath</a>
+                        </li>
+
+                        <li class="nav-item circle-item item5">
+                            <a class="nav-link  text-uppercase" href="#" data-bg="images/6.jpg">superhero</a>
+                        </li>
+                        <li class="nav-item circle-item item5">
+                            <a class="nav-link  text-uppercase" href="#" data-bg="images/6.jpg">pixel</a>
+                        </li>
+                    </ul>
+                </div>
+            </div> 
+        </nav>  
+    <section class="games-section  overflow-hidden">
+      <div class="container mt-5">
+         <div class="row" id="rowBody">
+      
+        </div>
+      </div>
+  </section>             
+    <!-- modal -->
+   <div class="modal fade" id="gameModal" tabindex="-1">
+
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+
+    <div class="modal-content bg-dark text-light">
+
+      <div class="modal-header border-secondary">
+
+        <h1 class="modal-title fs-4" id="modalTitle"></h1>
+
+        <button type="button" class="btn-close btn-close-white"
+          data-bs-dismiss="modal"></button>
+
+      </div>
+
+      <div class="modal-body">
+
+        <img id="modalImg" class="w-100 rounded mb-4" alt="">
+
+        <p id="modalDesc"></p>
+
+        <div class="d-flex gap-3 flex-wrap">
+
+          <span class="badge bg-info text-dark" id="modalGenre"></span>
+
+          <span class="badge bg-warning text-dark" id="modalPlatform"></span>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+ </div>
+
+     <script src="js/bootstrap.bundle.min.js"></script>  
+     <script src="js/main.js"></script>
+  </body>
+</html>
